@@ -1,6 +1,6 @@
 <h1>EEEP Walter Ramos</h1>
 <h2>Curso Técnico em Informática - Prof. Heden Silva</h2>
-<h3>Avaliações para conclusão de segundo semestre da aluna FRANCISCA GLAUCIENE BARROSO MARTINS</h3>
+<h3>Avaliações para conclusão do semestre 2026.2 da aluna FRANCISCA GLAUCIENE BARROSO MARTINS</h3>
 <p>
   Orientações:
   <ul>
